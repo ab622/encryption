@@ -1,0 +1,36 @@
+Assignment
+This assignment is used to assess the required outcomes for the course, as outlined in the course syllabus. These outcomes are:
+•	Outcome 2.3: Communicate effectively with both verbal and written forms in a variety of professional’s context..
+•	Outcome 3.1: Recognize the professional, ethical, legal, and social security issues and responsibilities.
+Project Title: Java Cryptographic Systems Implementation
+Project Description: In this project, students will implement both symmetric and asymmetric cryptographic systems using Java. The goal is to create a program that can encrypt and decrypt messages using various cryptographic algorithms.
+Project Components:
+Symmetric Cryptosystem Implementation:
+•	Implement a symmetric encryption algorithm, such as the Advanced Encryption Standard (AES) or Data Encryption Standard (DES).
+•	Create a user-friendly interface for users to input a message and a secret key.
+•	Encrypt the message using the chosen symmetric algorithm and the provided key.
+•	Implement decryption to recover the original message using the same key.
+Asymmetric Cryptosystem Implementation:
+•	Implement an asymmetric encryption algorithm, such as RSA or Elliptic Curve Cryptography (ECC).
+•	Develop a user interface for users to generate key pairs (public and private keys).
+•	Encrypt a message using the recipient's public key.
+•	Implement decryption using the recipient's private key to recover the original message.
+User Interface:
+•	Create a graphical user interface (GUI) using Java's Swing or JavaFX to make the program user-friendly.
+•	Include options for selecting the encryption algorithm, entering keys, and encrypting/decrypting messages.
+Documentation:
+•	Provide clear documentation on how to use the program.
+•	Explain the chosen cryptographic algorithms and their strengths/weaknesses.
+•	Include a user guide with screenshots to demonstrate the functionality.
+Testing:
+•	Perform thorough testing to ensure the correctness and security of the encryption and decryption processes.
+•	Test the program with various input messages and keys.
+Security Considerations:
+•	Discuss the importance of key management, key storage, and the security implications of the chosen cryptographic algorithms.
+Evaluation Criteria: Students will be evaluated based on the following criteria:
+•	Functionality (3 marks): Does the program correctly encrypt and decrypt messages using both symmetric and asymmetric encryption algorithms?
+•	User Interface (2 marks): Is the user interface user-friendly and intuitive?
+•	Documentation (2 marks): Is there clear and comprehensive documentation explaining the program's usage and cryptographic concepts?
+•	Security (2 marks): Are the security considerations and practices well-implemented and documented?
+•	Testing (1 mark): Has the program been thoroughly tested with different inputs to ensure its correctness?
+Submission: You should submit your Java code along with a written report that includes documentation, security considerations, and testing results.
